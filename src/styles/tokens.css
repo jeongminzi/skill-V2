@@ -1,0 +1,57 @@
+/* Semantic design tokens exposed as CSS custom properties.
+   Primitive values live in tokens/primitive.ts — keep in sync. */
+
+:root {
+  /* fg */
+  --fg-neutral-solid:     #1F2937;
+  --fg-neutral-muted:     #6B7280;
+  --fg-neutral-subtle:    #D1D5DB;
+  --fg-neutral-inverted:  #FFFFFF;
+  --fg-brand-solid:       #E85D93;
+  --fg-brand-contrast:    #C43C74;
+  --fg-critical-solid:    #EF4444;
+  --fg-positive-solid:    #10B981;
+  --fg-warning-solid:     #F59E0B;
+  --fg-informative-solid: #3B82F6;
+
+  /* bg */
+  --bg-layer-default:       #FFFFFF;
+  --bg-layer-floating:      #FFFFFF;
+  --bg-layer-app:           #fff7fa;
+  --bg-neutral-weak:        #F9FAFB;
+  --bg-neutral-muted:       #F3F4F6;
+  --bg-neutral-solid:       #1F2937;
+  --bg-brand-solid:         #E85D93;
+  --bg-brand-solid-pressed: #D94A82;
+  --bg-brand-weak:          #FFF4F8;
+  --bg-brand-muted:         #FCE3EC;
+  --bg-critical-weak:       #FEF2F2;
+  --bg-positive-weak:       #ECFDF5;
+  --bg-warning-weak:        #FEF3C7;
+  --bg-informative-weak:    #EFF6FF;
+
+  /* stroke */
+  --stroke-neutral-subtle: #F3F4F6;
+  --stroke-neutral-muted:  #E5E7EB;
+  --stroke-neutral-solid:  #D1D5DB;
+  --stroke-brand-solid:    #E85D93;
+  --stroke-brand-muted:    #FCE3EC;
+  --stroke-critical-solid: #EF4444;
+  --stroke-warning-solid:  #F59E0B;
+  --stroke-focused:        #60A5FA;
+
+  /* radius */
+  --radius-control: 12px;
+  --radius-card:    16px;
+  --radius-modal:   24px;
+  --radius-sheet:   28px;
+  --radius-pill:    9999px;
+
+  /* shadow */
+  --shadow-card:    0 1px 2px rgba(17, 24, 39, 0.04);
+  --shadow-popover: 0 4px 8px rgba(17, 24, 39, 0.06);
+  --shadow-modal:   0 20px 40px rgba(17, 24, 39, 0.12);
+
+  /* typography base */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Pretendard', sans-serif;
+}
